@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="AI Native 架构师技能手册：用自然语言完成技术建模、架构表达与专业可视化。"><title>AI Native 架构师技能手册</title>
+<style>
+:root{--bg:#f5f7fb;--ink:#17283c;--muted:#62748a;--blue:#245ba3;--teal:#147d73;--purple:#8051a0;--line:#dce4ed;--card:#fff}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--blue)}.hero{background:linear-gradient(125deg,#142d49,#245ba3);color:white;padding:64px max(24px,calc((100% - 1120px)/2)) 52px}.hero small{letter-spacing:.14em;opacity:.8}.hero h1{font-size:clamp(2rem,5vw,3.6rem);line-height:1.12;margin:16px 0}.hero p{max-width:760px;color:#dce9f8;font-size:1.08rem}.wrap{max-width:1120px;margin:auto;padding:28px 22px 70px}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:-22px}.stat,.card,.panel{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px;box-shadow:0 5px 20px #19395b0a}.stat strong{display:block;font-size:1.7rem;color:var(--blue)}h2{margin:42px 0 14px;font-size:1.65rem}h3{margin:0 0 8px}.muted{color:var(--muted)}.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.step{border-left:4px solid var(--blue);background:white;border-radius:8px;padding:16px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px}.card{display:block;color:inherit;text-decoration:none;transition:.18s}.card:hover{transform:translateY(-3px);border-color:#9bb8d8}.tag{font-size:.75rem;color:var(--teal);font-weight:700}.prompt{background:#10243a;color:#e7f0fa;border-radius:12px;padding:18px;white-space:pre-wrap;font-size:.93rem}.copy{border:0;border-radius:8px;background:#e8f0fa;color:#194e88;padding:9px 14px;cursor:pointer;font-weight:650}.tree{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.tree section{background:white;border:1px solid var(--line);border-radius:12px;padding:17px}.tree li{margin:5px 0}.footer{border-top:1px solid var(--line);padding-top:20px;color:var(--muted);font-size:.9rem}@media(max-width:650px){.stats,.steps{grid-template-columns:1fr}.hero{padding-top:42px}}
+</style></head><body>
+<header class="hero"><small>ARCHITECTURE · MODELING · VISUALIZATION</small><h1>AI Native<br>架构师技能手册</h1><p>从自然语言描述业务与技术思想开始，先完成语义建模与草图确认，再探索视觉风格，最终交付准确、清晰、专业的技术图形。</p></header>
+<main class="wrap">
+<div class="stats"><div class="stat"><strong>11 个</strong>专项技能方向</div><div class="stat"><strong>6 阶段</strong>人机协作方法</div><div class="stat"><strong>持续迭代</strong>案例与提示词知识库</div></div>
+<h2>核心方法：先语义，后风格</h2><p class="muted">不要一开始就要求 AI 画得漂亮。先让它理解你要表达的系统、角色、关系和规则，确认草图正确后，再要求它提出多种视觉方案。</p>
+<div class="steps"><div class="step"><b>01 自然语言描述</b><br><span class="muted">像架构师一样讲系统、参与者、职责和关键流程。</span></div><div class="step"><b>02 语义建模与草图</b><br><span class="muted">AI 提取结构、关系、条件、异常与边界，先画低保真图。</span></div><div class="step"><b>03 内容确认</b><br><span class="muted">检查参与者、方向、逻辑、状态和遗漏，不急着美化。</span></div><div class="step"><b>04 风格探索</b><br><span class="muted">让 AI 提出三种差异明显的视觉方向，并展示同一内容。</span></div><div class="step"><b>05 视觉优化</b><br><span class="muted">根据直观反馈调整布局、层次、密度和阅读节奏。</span></div><div class="step"><b>06 验收交付</b><br><span class="muted">检查图形语义未被破坏，导出 SVG/PNG 并保留可编辑源文件。</span></div></div>
+<h2>技能树</h2><div class="tree">
+<section><span class="tag">SYSTEM DESIGN</span><h3>系统设计</h3><ul><li>技术架构图</li><li>UML 时序图</li><li>领域建模（DDD）</li><li>数据建模与数据流</li><li>状态建模</li></ul></section>
+<section><span class="tag">BUSINESS & PRODUCT</span><h3>业务与产品</h3><ul><li>产品能力地图</li><li>用户旅程与服务蓝图</li><li>业务流程与 BPMN</li></ul></section>
+<section><span class="tag">ENGINEERING</span><h3>专项技术</h3><ul><li>AI / Agent 系统设计</li><li>性能、可靠性与可观测性</li></ul></section>
+<section><span class="tag">DECISION & COMMUNICATION</span><h3>决策与表达</h3><ul><li>技术决策与 ADR</li><li>技术路线图</li><li>技术汇报与全景表达</li></ul></section>
+</div>
+<h2>通用风格探索提示词</h2><p class="muted">在业务内容和草图确认之后使用。无需手工指定每个颜色、坐标或字体。</p>
+<div class="prompt" id="p">内容已经确认。请基于同一套技术语义，主动设计三种有明显差异的专业视觉方案，不要只更换配色，而要探索不同的信息组织方式、布局结构和阅读层次。分别使用 SVG 绘制并实际渲染，检查文字重叠、连线方向、边界、留白和移动端可读性。先展示三种完整效果，再给出各自适用场景与优缺点。不要擅自改变业务逻辑；如发现语义冲突，先提出问题。</div><p><button class="copy" onclick="navigator.clipboard.writeText(document.getElementById('p').innerText).then(()=>this.innerText='已复制')">复制提示词</button></p>
+<h2>专项手册</h2><div class="grid">
+<a class="card" href="#architecture"><span class="tag">01 · SYSTEM</span><h3>技术架构图</h3><p class="muted">系统边界、分层分域、组件关系、部署拓扑。</p></a>
+<a class="card" href="#sequence"><span class="tag">02 · UML</span><h3>UML 时序图</h3><p class="muted">参与者、调用链、异步、并发、异常与重试。</p></a>
+<a class="card" href="#product"><span class="tag">03 · PRODUCT</span><h3>产品设计图</h3><p class="muted">能力地图、用户旅程、服务蓝图、功能结构。</p></a>
+<a class="card" href="#process"><span class="tag">04 · BUSINESS</span><h3>业务流程图</h3><p class="muted">泳道、BPMN、业务规则、决策与状态流转。</p></a>
+<a class="card" href="#domain"><span class="tag">05 · DOMAIN</span><h3>领域建模</h3><p class="muted">限界上下文、聚合、实体、领域事件。</p></a>
+<a class="card" href="#data"><span class="tag">06 · DATA</span><h3>数据建模</h3><p class="muted">ER 图、数据血缘、数据流与维度模型。</p></a>
+<a class="card" href="#state"><span class="tag">07 · STATE</span><h3>状态建模</h3><p class="muted">状态机、生命周期、事件与守卫条件。</p></a>
+<a class="card" href="#ai"><span class="tag">08 · AI SYSTEMS</span><h3>AI 系统设计</h3><p class="muted">Agent Loop、Harness、RAG、多 Agent 协作。</p></a>
+<a class="card" href="#reliability"><span class="tag">09 · RELIABILITY</span><h3>性能与可靠性</h3><p class="muted">关键路径、故障树、容灾、可观测性。</p></a>
+<a class="card" href="#decision"><span class="tag">10 · DECISIONS</span><h3>技术决策</h3><p class="muted">ADR、方案权衡、风险与技术演进。</p></a>
+<a class="card" href="#report"><span class="tag">11 · COMMUNICATION</span><h3>技术汇报</h3><p class="muted">技术全景、价值表达、战略地图。</p></a>
+</div>
+<h2>业界案例与引用原则</h2><div class="panel"><p>专项学习应结合真实、可追溯的业界案例。每个案例记录原始发布机构、原文链接、图形出处、许可或转载条件、学习要点。未经许可不复制受版权保护的图片；优先链接原图、使用明确开放许可的素材，或制作注明“教学重绘”的原创示意图。</p><p>建议优先研究 Microsoft Azure Architecture Center、AWS Architecture Center、Kubernetes、CNCF、Google SRE、Camunda、W3C、Anthropic 等公开资料。引用时以原始页面为准，并核实版本与许可。</p></div>
+<h2>版本与贡献</h2><div class="panel"><p><b>当前网站初始版</b>：方法论总览与技能树入口。专项章节、逐项验收的 SVG 图例和经核实的业界原图资料将分批补充。</p><p>欢迎通过 GitHub Issues 提交案例建议、错误修订和学习需求。案例应注明来源，不提交公司内部资料、个人隐私或未获授权的内容。</p><p><a href="https://github.com/garfieldchen/ai-native-architect-handbook">GitHub 仓库</a> · <a href="https://github.com/garfieldchen/ai-native-architect-handbook/issues">反馈与建议</a></p></div>
+<footer class="footer">AI Native 架构师技能手册 · 公开学习项目 · 以技术语义准确性、来源可追溯和版权合规为优先。</footer>
+</main></body></html>
